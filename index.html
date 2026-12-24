@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Management System</h1>
+
+    <button id="loadStudents">Load Students</button>
+
+    <form id="studentForm">
+        <input type="text" id="name" placeholder="Student Name" required>
+
+        <input type="email" id="email" placeholder="Email" required>
+
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <button type="submit" id="submitBtn">Add Student</button>
+    </form>
+
+    <div id="message"></div>
+
+    <div class="search-container">
+        <input 
+            type="text" 
+            id="searchInput" 
+            placeholder="Search students by name..."
+        >
+    </div>
+    <select id="emailFilter">
+        <option value="all">All domains</option>
+        <option value="biz">.biz</option>
+        <option value="com">.com</option>
+        <option value="net">.net</option>
+    </select>
+    <select id="sortFilter">
+        <option value="none">None</option>
+        <option value="asc">asc</option>
+        <option value="desc">desc</option>
+    </select>
+
+    <div id="studentContainer"></div>
+
+    <script  type="module" src="script.js"></script>
+</body>
+</html>
