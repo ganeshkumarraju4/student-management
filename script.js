@@ -10,6 +10,8 @@ import {
 import {getStudents,addStudent,updateNumber,deleteStudent} from './api.js';
 import { debounce, throttle } from './utils.js';
 
+//student search functionality
+
 //students array
 export let students = [];
 
